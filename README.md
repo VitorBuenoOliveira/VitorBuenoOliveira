@@ -3,7 +3,7 @@
 <h3 align="center">Estudante de Engenharia da Computação | Interessado em Automação e Engenharia de Dados</h3>
 
 <p align="center">
-  🎓 8º semestre de Engenharia da Computação — UNASP<br>
+  🎓 9º semestre de Engenharia da Computação — UNASP<br>
   🎯 Focado em automação de processos, sistemas web e Engenharia de Dados / Analytics Engineering<br>
   📫 Contato: vitorb.oliveira14@gmail.com
 </p>
