@@ -37,6 +37,8 @@
 
 **[Hacklab Glina 2026](https://github.com/Nexxus-Hackathon/Hacklab-Glina-chatbot)** — Chat de compliance que responde com o trecho exato da fonte. Trabalhei na parte de IA com modelo local (Ollama).
 
+**[IA Descomplicada — UNASP + IBM 2026](https://github.com/Nexxus-Hackathon/hackaton-unasp-2026)** — API que transforma o relato de uma crise em habilidades necessárias e encontra voluntários por perto. Minha frente era a IA com o watsonx.ai.
+
 ---
 
 ### 🛠️ Tecnologias que eu uso
