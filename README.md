@@ -25,6 +25,18 @@
 
 **[MedlinkProject](https://github.com/VitorBuenoOliveira/MedlinkProject)** — Sistema de transporte de pacientes em ambulâncias: cadastro de pacientes, gestão de motoristas, agendamento e acompanhamento em mapa. Projeto Integrador 2025.
 
+**HelpInventory** _(repositório privado)_ — Sistema de inventário de TI de um colégio, com 1.695 equipamentos: log de cada alteração com motivo, etiquetas QR, campos de rede, relatórios em PDF e Excel, e um painel de TI que roda do pendrive para coletar a ficha das máquinas. FastAPI, PostgreSQL, React e PowerShell.
+
+---
+
+### 🏆 Hackathons com o time Nexxus
+
+**[NASA Space Apps Challenge 2026](https://github.com/Nexxus-Hackathon/Hackathon-Nasa-apps-challenge-2026)** — Globo que mostra mudanças na superfície da Terra pelo radar do satélite NISAR. Fiz o agente que responde às perguntas.
+
+**[WFEO World Engineering Day 2027](https://github.com/Nexxus-Hackathon/nexxus-transport)** — Contagem de passageiros dentro do ônibus para mostrar, no ponto, quão cheios estão os próximos. Fiquei com o vídeo e o envio.
+
+**[Hacklab Glina 2026](https://github.com/Nexxus-Hackathon/Hacklab-Glina-chatbot)** — Chat de compliance que responde com o trecho exato da fonte. Trabalhei na parte de IA com modelo local (Ollama).
+
 ---
 
 ### 🛠️ Tecnologias que eu uso
@@ -32,6 +44,12 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white"/>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
